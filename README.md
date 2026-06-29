@@ -14,6 +14,7 @@
 ```
 JavaFileTools/
 ├── .gitignore
+├── JavaFileTools.iml
 ├── README.md
 ├── build.bat                 — компиляция всего проекта
 ├── search.bat                — запуск задачи №1 (поиск)
